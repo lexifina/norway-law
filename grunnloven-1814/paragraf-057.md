@@ -1,0 +1,3 @@
+# § 57
+
+§ 57. I Kjøbstæderne udnævnes een Valgmand for hver 50 stemmeberettigede Indvaanere. Disse Valgmænd samles inden 8 Dage derefter, paa et af Øvrigheden dertil bestemt Sted, og udnævne enten af deres egen Midte, eller blandt de øvrige Stemmeberettigede i deres Valgdistrict 1/4 af deres eget Antal til at møde og tage Sæde paa Storthinget, saaledes, at 3 til 6 vælge Een, 7 til 10 To, 11 til 14 Tre, 15 til 18 Fire, som er det høieste Antal, nogen Bye maa sende. Har en Kjøbstad færre end 150 stemmeberettigede Indvaanere, sender den sine Valgmænd til nærmeste Kjøbstad, for at stemme i Forening med dennes Valgmænd, og ansees da begge Kjøbstæder som eet District.
