@@ -1,0 +1,3 @@
+# § 41
+
+§ 41. Er nærmeste Tronarving ved Kongens Død umyndig, fører Enkedronningen, om hun er Kongens kjødelige Moder, saalænge hun forbliver Enke, Regjeringen i Forening med Statsraadet, indtil Kongen vorder myndig. Er saadan Enkedronning ei til, da fører den nærmeste arveberettigede Prinds, som da er over 25 Aar gammel, Regjeringen paa samme Maade, under Tittel af Regent. Er Regentskabet tilfaldet en Fjernere i Arveordenen, paa Grund af, at den Nærmere ei var fuldmyndig, da skal den Første fravige det for den Sidstnævnte, saasnart denne har opnaaet 25 Aars Alder. I disse Tilfælde affattes Beslutningerne i Statsraadet efter de fleste Stemmer, og har Enkedronningen eller Regenten 2 Stemmer.

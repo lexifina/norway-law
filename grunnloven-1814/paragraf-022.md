@@ -1,0 +1,3 @@
+# § 22
+
+§ 22. Statsraadets Medlemmer og de Embedsmænd, som ere ansatte ved dets Comptoirer, Gesandter og Consuler, civile og geistlige Overøvrighedspersoner, Regimenters og andre militaire Corpsers Chefer, Comandanter i Fæstninger og Høistbefalende paa Krigsskibe kunne, uden foregaaende Dom afskediges af Kongen, efterat han derom har hørt Statsraadets Betænkning. Hvorvidt Pension bør tilstaaes de saaledes afskedigede Embedsmænd, afgjøres af det næste Storthing. Imidlertid nyde de 2/3 af deres forhen hafte Gage. Andre Embedsmænd kunne ikkun suspenderes af Kongen, og skulle da strax tiltales for Domstolene, men de maae ei, uden efter Dom afsettes, ei heller mod deres Vilie forflyttes.

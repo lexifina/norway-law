@@ -1,0 +1,3 @@
+# § 32
+
+§ 32. I Statsraadet føres Protocol over alle de Sager, som der forhandles. Enhver, som har Sæde i Statsraadet, er pligtig til med Frimodighed at sige sin Mening, hvilken Kongen er forbunden at høre. Men det er denne forbeholdt at fatte Beslutning efter sit eget Omdømme. Finder noget Medlem af Statsraadet, at Kongens Beslutning er stridende mod Statsformen eller Rigets Love, eller øiensynligen er skadelig for Riget; er det Pligt at gjøre kraftige Forestillinger derimod, samt at tilføie sin Mening i Protocollen. Den, der ikke saaledes har protesteret, ansees at have været enig med Kongen og er ansvarlig derfor, saaledes som siden bestemmes.
