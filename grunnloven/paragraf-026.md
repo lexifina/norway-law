@@ -1,3 +1,3 @@
 # § 26
-Kongen har rett til å innkalle tropper, begynne krig til forsvar av landet og slutte fred, inngå og oppheve forbund, sende og motta sendemenn.
-Traktater om saker som er av særlig stor viktighet, og i alle tilfeller traktater hvis iverksettelse etter Grunnloven nødvendiggjør en ny lov eller stortingsbeslutning, blir først bindende når Stortinget har gitt sitt samtykke dertil.
+Kongen har rett til å inngå og oppheve folkerettslige avtaler og til å sende og motta diplomatiske representanter.
+Folkerettslige avtaler om saker som er av særlig stor viktighet, og i alle tilfeller folkerettslige avtaler hvis iverksettelse etter Grunnloven nødvendiggjør en ny lov eller et stortingsvedtak, blir først bindende når Stortinget har gitt sitt samtykke dertil.

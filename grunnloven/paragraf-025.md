@@ -1,4 +1,7 @@
 # § 25
-Kongen har høyeste befaling over rikets land- og sjømakt. Den må ikke forøkes eller forminskes uten Stortingets samtykke. Den må ikke overlates i fremmede makters tjeneste, og ingen fremmede makters krigsfolk, unntatt hjelpetropper imot fiendtlig overfall, må gis adgang til riket uten Stortingets samtykke.
-Landvernet og de øvrige tropper som ikke kan henregnes til linjetroppene, må aldri uten Stortingets samtykke brukes utenfor rikets grenser.
-Regjeringen har ikke rett til å bruke militær makt mot innbyggerne uten etter lov, med mindre en forsamling forstyrrer den offentlige ro og ikke øyeblikkelig oppløses etter at de lovbestemmelser som angår opprør, tre ganger høyt og tydelig er opplest for forsamlingen av den sivile øvrighet.
+Kongen har høyeste befaling over rikets forsvarsmakt. Kongen har rett til å mobilisere forsvarsmakten, begynne krig til forsvar av landet og slutte fred.
+Forsvarsmakten må ikke overlates til fremmede makter, men begrenset kommandomyndighet kan tildeles rikets allierte for den tid riket deltar i en operasjon sammen med allierte.
+Forsvarsmakten må ikke forøkes eller forminskes uten Stortingets samtykke.
+Forsvarsmakten må ikke uten Stortingets samtykke sendes ut av riket dersom det medfører en vesentlig svekkelse av rikets forsvar.
+Ingen fremmede stridskrefter, unntatt allierte styrker, må gis adgang til riket uten Stortingets samtykke.
+Kongen har ikke rett til å bruke militær makt mot innbyggerne uten etter lov.
