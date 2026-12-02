@@ -1,0 +1,17 @@
+{
+ "corpus": "no/national/acts",
+ "path": "norway/national/acts",
+ "acts": 4055,
+ "future_branch": "fremtidig",
+ "publisher": "Lovdata (Norsk Lovtidend)",
+ "name": "Norway",
+ "code": "NO",
+ "language": "no",
+ "coverage": "4055 acts, 4575 dated versions from 1899-12-16 to 2026-11-02",
+ "history": "in-force",
+ "history_from": "1899-12-16",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Lovdata (Norsk Lovtidend).",
+ "in_force_trailer": "In-force"
+}
