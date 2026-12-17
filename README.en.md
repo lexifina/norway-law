@@ -11,9 +11,9 @@ The law of Norway as a git history: one file per provision, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Norway's national law, which global-law reads at `norway/national/acts/`.
 
-**What is in it now:** the Constitution, in its bokmål and nynorsk texts, and 29 other laws, replayed from every announcement in Norsk Lovtidend, with 633 versions; and 4,061 further acts with their current text only, as Lovdata consolidates them (673 laws and 3,388 central regulations; 37 of them are not yet in force, so not yet on `main`). Each act's folder has a `README.md` listing every provision, how often it changed and when ([`arbeidsmiljoloven/README.md`](arbeidsmiljoloven/README.md)); [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions.
+**What is in it now:** the Constitution, in its bokmål and nynorsk texts, and 29 other laws, replayed from every announcement in Norsk Lovtidend, with 633 versions; and 4,061 further acts with their current text only, as Lovdata consolidates them (673 laws and 3,388 central regulations; 37 of them are not yet in force, so not yet on `main`). Each act's folder has a `README.md` listing every provision, how often it changed and when ([`lover/arbeidsmiljoloven/README.md`](lover/arbeidsmiljoloven/README.md)); [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions.
 
-Each act is a folder named after its short title, or after its Lovtidend id when it has none (`arbeidsmiljoloven/` is the Lov om arbeidsmiljø, arbeidstid og stillingsvern mv., the Working Environment Act, lov 17. juni 2005 nr. 62; `for-2013-08-19-1000/` is a regulation of 19 August 2013); each paragraph is a file (`paragraf-14-009.md` is § 14-9), and so is each chapter heading.
+Each act is a folder named after its short title, or after its Lovtidend id when it has none, the acts in `lover/` and the regulations in `forskrifter/<year>/` (`lover/arbeidsmiljoloven/` is the Lov om arbeidsmiljø, arbeidstid og stillingsvern mv., the Working Environment Act, lov 17. juni 2005 nr. 62; `forskrifter/2013/for-2013-08-19-1000/` is a regulation of 19 August 2013); each paragraph is a file (`paragraf-14-009.md` is § 14-9), and so is each chapter heading.
 
 The text is in Norwegian, bokmål or nynorsk as each act was made (older acts in the spelling of their day), as Lovtidend and Lovdata print it. An English translation is not part of this record.
 
@@ -21,9 +21,9 @@ The text is in Norwegian, bokmål or nynorsk as each act was made (older acts in
 
 | Question | Command |
 | --- | --- |
-| Every change to § 14-9 of the Working Environment Act | `git log -p --word-diff -- arbeidsmiljoloven/paragraf-14-009.md` |
-| Which law wrote each ledd of § 14-9? | `git blame arbeidsmiljoloven/paragraf-14-009.md` |
-| Every version of the Working Environment Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- arbeidsmiljoloven` |
+| Every change to § 14-9 of the Working Environment Act | `git log -p --word-diff -- lover/arbeidsmiljoloven/paragraf-14-009.md` |
+| Which law wrote each ledd of § 14-9? | `git blame lover/arbeidsmiljoloven/paragraf-14-009.md` |
+| Every version of the Working Environment Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lover/arbeidsmiljoloven arbeidsmiljoloven` |
 | § 14-9 as in force on 1 January 2015 | `python tools/gjeldende.py 2015-01-01 arbeidsmiljoloven 14-9` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add norway/national/acts
-python3 tools/law.py show 2026-01-01 norway/national/acts/arbeidsmiljoloven/paragraf-14-009.md
+python3 tools/law.py show 2026-01-01 norway/national/acts/lover/arbeidsmiljoloven/paragraf-14-009.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

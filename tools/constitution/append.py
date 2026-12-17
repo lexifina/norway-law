@@ -1,4 +1,4 @@
-"""Append the Grunnlov amendments of 3 November 2026 to grunnloven/ (Bokmål) and grunnlova/ (Nynorsk).
+"""Append the Grunnlov amendments of 3 November 2026 to lover/grunnloven/ (Bokmål) and lover/grunnlova/ (Nynorsk).
 
     python -X utf8 tools/constitution/append.py <download dir> [--check] [--commit]
 
@@ -30,6 +30,8 @@ import urllib.request
 API = "https://api.lovdata.no/v1/publicData/get/"
 FILES = ("gjeldende-lover.tar.bz2", "lovtidend-avd1-2026.tar.bz2")
 LANGS = (("grunnloven", "nl/nl-18140517-000.xml"), ("grunnlova", "nl/nl-18140517-000-nn.xml"))
+# Since 2026-12-17 the acts' folders are under lover/ (data/paths.json).
+PATH = {"grunnloven": "lover/grunnloven", "grunnlova": "lover/grunnlova"}
 ANNOUNCEMENTS = (
     ("2026-11-20-2434", ["41"]),
     ("2026-11-20-2435", ["25", "26", "75"]),
@@ -136,9 +138,9 @@ def main():
         print(f, h)
     if "--check" in sys.argv:
         for folder, files in texts.items():
-            held = [l.split("\t")[1].split("/")[1] for l in git("ls-tree", "HEAD", folder + "/").splitlines()]
+            held = [l.split("\t")[1].rsplit("/", 1)[1] for l in git("ls-tree", "HEAD", PATH[folder] + "/").splitlines()]
             held = [h for h in held if h.startswith("paragraf-")]
-            diff = [f for f in held if f not in files or git("show", "HEAD:%s/%s" % (folder, f)) + "\n" != files[f]]
+            diff = [f for f in held if f not in files or git("show", "HEAD:%s/%s" % (PATH[folder], f)) + "\n" != files[f]]
             extra = [f for f in files if f not in held]
             print(folder, "held", len(held), "rendered", len(files), "differ", diff, "not held", extra)
     if "--commit" in sys.argv:
@@ -153,10 +155,10 @@ def main():
                 for sec in secs:
                     f = "paragraf-%03d.md" % int(sec)
                     data = texts[folder][f].encode("utf-8")
-                    if git("show", "%s:%s/%s" % (head, folder, f)).encode("utf-8") + b"\n" == data:
+                    if git("show", "%s:%s/%s" % (head, PATH[folder], f)).encode("utf-8") + b"\n" == data:
                         continue
                     blob = git("hash-object", "-w", "--stdin", inp=data)
-                    git("update-index", "--add", "--cacheinfo", "100644,%s,%s/%s" % (blob, folder, f), env=env)
+                    git("update-index", "--add", "--cacheinfo", "100644,%s,%s/%s" % (blob, PATH[folder], f), env=env)
                     changed.setdefault(folder, []).append("§ " + sec)
             tree = git("write-tree", env=env)
             bm, nn = ", ".join(changed.get("grunnloven", [])), ", ".join(changed.get("grunnlova", []))

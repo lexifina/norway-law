@@ -1,4 +1,4 @@
-"""Writes grunnloven-1814/: the Constitution as signed at Eidsvoll on 17 May 1814, from the Storting's
+"""Writes lover/grunnloven-1814/: the Constitution as signed at Eidsvoll on 17 May 1814, from the Storting's
 transcription of the original document.
 
     python -X utf8 tools/constitution/grunnloven_1814.py --repo DIR [--src FILE]
@@ -18,7 +18,7 @@ import re
 import urllib.request
 
 URL = "https://www.stortinget.no/no/Stortinget-og-demokratiet/Kronologi/1814/Transkripsjon/"
-OUT = "grunnloven-1814"
+OUT = "lover/grunnloven-1814"  # grunnloven-1814/ at the top level until 2026-12-17
 
 
 def page_lines(raw):
