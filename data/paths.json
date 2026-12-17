@@ -1,4 +1,14 @@
 {
+"place": [
+[
+"for-(1[6-9]\\d\\d|20[0-2]\\d)-\\d\\d-\\d\\d-.+",
+"forskrifter/\\1/\\g<0>"
+],
+[
+"(?!for-\\d)[a-z0-9][a-z0-9-]*",
+"lover/\\g<0>"
+]
+],
 "paths": {
 "a-opplysningsloven": "lover/a-opplysningsloven",
 "abortloven": "lover/abortloven",
